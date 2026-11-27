@@ -174,7 +174,7 @@ If `run-node.sh` cannot find the socket it tells you to run `systemctl --user en
 
 ## 5. Join with a phone
 
-A phone joins as a full node, running the web app in the browser; it is not a remote control. The app is a static page built from `packages/web`, deployed to GitHub Pages by `.github/workflows/pages.yml`. In the commands below `<PAGES_URL>` is wherever you host it (the address Pages gives you after you set it up).
+A phone joins as a full node, running the web app in the browser; it is not a remote control. The app is a static page built from `packages/web`, deployed to GitHub Pages by `.github/workflows/pages.yml` under `app/` (<https://adip1353.github.io/BirdSong/app/>; the root of the site is the showcase page in `site/`). In the commands below `<PAGES_URL>` is wherever you host it (the address Pages gives you after you set it up).
 
 **The join link** has this format; the passphrase, environment and profile live in the part after `#`, so they are never sent to a server:
 

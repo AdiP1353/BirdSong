@@ -1,6 +1,6 @@
 # Demo-day runbook
 
-Placeholders: `<HUB_IP>` is the LAN IP of the dashboard laptop, `<PASSPHRASE>` the channel passphrase for the day (letters and digits only keeps shell quoting simple), `<PAGES_URL>` the GitHub Pages address of the phone app, ending in `/`.
+Placeholders: `<HUB_IP>` is the LAN IP of the dashboard laptop, `<PASSPHRASE>` the channel passphrase for the day (letters and digits only keeps shell quoting simple), `<PAGES_URL>` the GitHub Pages address of the phone app, ending in `/` (for this repository <https://adip1353.github.io/BirdSong/app/>; the root of the Pages site is the showcase page).
 
 Everything here was written from the code and scripts. Real speakers and microphones, real phones and the arm64 image build have **not** been verified by the automated runs; step 1 and step 2 are where you verify them.
 

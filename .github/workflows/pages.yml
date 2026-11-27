@@ -1,4 +1,4 @@
-name: Deploy web to Pages
+name: Deploy showcase and phone app to Pages
 on:
   push:
     branches: [main]
@@ -23,8 +23,13 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build -w @birdsong/web
+      # The showcase page (site/) is the root of the Pages site; the phone app is under app/.
+      - run: |
+          mkdir -p _site
+          cp -r site/. _site/
+          cp -r packages/web/dist _site/app
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: packages/web/dist
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
